@@ -4,3 +4,15 @@ output/
 __pycache__/
 *.pyc
 /*.pdf
+
+# Local workspace files
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+*HANDOFF*.md
+IDEAS.md
+WORKQUEUE.md
+TODO.md
+.claude/
+.codex/
+.agents/
